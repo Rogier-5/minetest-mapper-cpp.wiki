@@ -16,6 +16,20 @@ If you do try them, please let me know your results.
 
 > [minetestmapper (20150301 - 64-bit)](downloads/windows/minetestmapper-20150301-win64.zip)
 
+* (optional) Verify the integrity of the file. There are several MD5 and SHA1/SHA256 checksum
+  calculators out there.
+  [Microsoft](http://support.microsoft.com/kb/841290) has an (unofficial) version as well.
+
+	minetestmapper-20150301-win32.zip:
+        MD5: ac339a74783cfe7460af29d36e077b90
+        SHA1: 3c3a57597fdbfceaf87d4970d3adecb5fc077c41
+	SHA256: 1915cb690f17de7435371f8f06a9480d6eb100f3b3be41079644f5539adfe8e1
+
+	minetestmapper-20150301-win64.zip:
+	MD5: 444f792f44be2ed6ae1c50f93056256e
+	SHA1: ddbc7f45c6403745d348221cdad8c3357e10a217
+	SHA256: 0adff28966199e957515e43f4d4bc229c36a3383e38acce30b179f8e454c6f45
+
 * Unpack it somewhere in your user directory. Do not place it in `c:\Program Files\`
   or another 'standard' location for programs. That seems to cause problems. Alongside your minetest
   package should be just fine.
