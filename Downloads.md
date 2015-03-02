@@ -6,6 +6,11 @@ This page is intended to become a downloads page.
 For the moment, it contains just a few Windows builds. I cross-compiled them using MinGW on linux,
 they start fine under wine, and I've heard they run fine on a real copy of Windows as well.
 
+They were compiled with support for both the `sqlite3` and the `leveldb` backends. The redis backend
+was not compiled in.
+
+The packages also include the manual, both in `rst` format (readable like plain text), and HTML format
+
 ## Installation
 * Download the appropriate version.
 
