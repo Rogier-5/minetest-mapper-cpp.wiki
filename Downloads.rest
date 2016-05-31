@@ -70,8 +70,16 @@ and start mapping.
 The gd library, for compiling minetestmapper with MSVC
 ------------------------------------------------------
 
-This is `version 2.2.1`_ of the gd library (even though it says '2.1.0'), compiled with zlib version 1.2.8.8,
-suitable for compiling minetestmapper on Windows using MSVC.
+**NOTE**:
+        The gd downloads are currently not available at the locations mentioned below.
+        They will be made available when a new release is made, which is planned soon.
+        Until then, the precompiled versions of gd can also be obtained from here:
+        https://github.com/Rogier-5/minetest-mapper-cpp/pull/13#issuecomment-221565359
+
+------------------------
+
+This is `version 2.2.1`_ of the gd library (even though it says '2.1.0'), compiled with zlib
+version 1.2.8.8, suitable for compiling minetestmapper on Windows using MSVC.
 
 .. _`version 2.2.1`: https://github.com/libgd/libgd/releases/tag/gd-2.2.1
 
