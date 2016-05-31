@@ -67,3 +67,25 @@ __ http://support.microsoft.com/kb/841290
 If all is well, it prints a long help message. Next, read the manual (included in the ``doc`` directory),
 and start mapping.
 
+The gd library, for compiling minetestmapper with MSVC
+------------------------------------------------------
+
+This is `version 2.2.1`_ of the gd library (even though it says '2.1.0'), compiled with zlib version 1.2.8.8,
+suitable for compiling minetestmapper on Windows using MSVC.
+
+.. _`version 2.2.1`: https://github.com/libgd/libgd/releases/tag/gd-2.2.1
+
+* `gd version 2.2.1 for Windows 32-bit`_::
+
+        MD5: e85d05ef866eb972273b4dfd775cbdcd
+        SHA1: ac228d26dfc6e2208bf20150ef8c980eb77a6192
+        SHA256: f5577ab951b08aba6fc685bf63a7429af68a51a32387eea8fbbd8d777793ff7d
+
+* `gd version 2.2.1 for Windows 64-bit`_::
+
+        MD5: 23fd5611e2a31029bcfcdf0d8f1afab6
+        SHA1: cbd2748552062ebc3f91e0f47be628ec44fdeaba
+        SHA256: fe259e918d98af1b5a55873610096a078996a5d93044fe4bac9d94cee9918906
+
+.. _`gd version 2.2.1 for Windows 32-bit`: ../downloads/windows/libgd-2.1.0-win32.zip
+.. _`gd version 2.2.1 for Windows 64-bit`: ../downloads/windows/libgd-2.1.0-win64.zip
