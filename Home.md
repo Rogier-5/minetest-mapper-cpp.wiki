@@ -2,5 +2,5 @@
 
 Welcome to the Minetest Mapper wiki!
 
-(not much content yet).
+Apart from the [downloads page](../Downloads), there isn't much content yet.
 
