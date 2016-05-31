@@ -19,10 +19,10 @@ Minetestmapper version 20150301 - compiled using MinGW
 These windows versions were cross-compiled using MinGW on linux,
 they start fine under wine, and I've heard they run fine on a real copy of Windows as well.
 
-They were compiled with support for both the `SQLite3` and the `LevelDB` backends.
-The `Redis` and `PostgreSQL` backends were not compiled in.
+They were compiled with support for both the ``SQLite3`` and the ``LevelDB`` backends.
+The ``Redis`` and ``PostgreSQL`` backends were not compiled in.
 
-The packages also include the manual, both in `rst` format (readable like plain text), and HTML format
+The packages also include the manual, both in ``rst`` format (readable like plain text), and ``HTML`` format
 
 **Installation**
 
