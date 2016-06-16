@@ -98,78 +98,86 @@ Minetestmapper version 20160531
 
 The following Linux downloads are currently available.
 
-Debian stretch (current as of 15 june 2016)
-...........................................
+Debian stretch packages (.deb)
+..............................
 
-* `32-bit, .deb installable package`_::
+These were compiled on an up-to-date installation of Debian
+stretch, as of 15 june 2016.
+
+Support for all database backends is included (SQLite3, PostgreSQL, LevelDB and Redis).
+
+* `i386 package (version 20160531.3-g6a4c2aeb)`_::
 ```
 	MD5: d35250781469d8b14836658619b2422f
 	SHA1: 80b7c2c943532d9c68ca078ad78e06c33c134c2a
 	SHA256: 523f9a2b93d1b102a60d8096da0adf28f15b2077b85f9b574c72b2199d845a6b
 ```
 
-* `64-bit, .deb installable package`_::
+* `amd64 package (version 20160531.3-g6a4c2aeb)`_::
 ```
 	MD5: 30c952964b8b92983848d0b1577eb886
 	SHA1: 2e66e03440af1f7f939336a07663d6401d69a252
 	SHA256: 8019abbdb0b87f64fd9b32bedd08a0b4a463d3481c6a8742fe1bb18f773ce2c0
 ```
 
-.. _`32-bit, .deb installable package`: https://github.com/Rogier-5/minetest-mapper-cpp/releases/download/20160531/minetestmapper_20160531.3-g6a4c2aeb-1_i386.debian-stretch.deb
-.. _`64-bit, .deb installable package`: https://github.com/Rogier-5/minetest-mapper-cpp/releases/download/20160531/minetestmapper_20160531.3-g6a4c2aeb-1_amd64.debian-stretch.deb
+.. _`i386 package (version 20160531.3-g6a4c2aeb)`: https://github.com/Rogier-5/minetest-mapper-cpp/releases/download/20160531/minetestmapper_20160531.3-g6a4c2aeb-1_i386.debian-stretch.deb
+.. _`amd64 package (version 20160531.3-g6a4c2aeb)`: https://github.com/Rogier-5/minetest-mapper-cpp/releases/download/20160531/minetestmapper_20160531.3-g6a4c2aeb-1_amd64.debian-stretch.deb
 
-Ubuntu
-......
+Ubuntu (see Debian)
+...................
 
-The Debian stretch packages (see above) may also work on Ubuntu.
+The Debian stretch packages (see above) may also work on a recent version of Ubuntu.
 
 Plain archive for installation in /usr/local
 ............................................
 
 These were compiled on a current (as of 15 june 2015) version of
-debian stretch. They may or may not work on other distributions.
+Debian stretch. They might also work on other distributions.
+
+Support for all database backends is included (SQLite3, PostgreSQL, LevelDB and Redis).
 
 **Installation**
 
-In order to install these archives, use the following commands::
-
+In order to install these archives, use the following commands:
+```
 cd /usr/local
 tar -xf <archive-name> --strip-components=1
+```
 
 They can be installed in any other place as well, but minetestmapper
-will search for system colors files in `/usr/local/share/games/minetestmapper`.
+will search for system colors files in ``/usr/local/share/games/minetestmapper``.
 
-**Special dependencies**
+**Dependencies**
 
-The binary was linked with the following libraries. Other (later)
+These minetestmapper binaries require the following libraries. Other (later)
 minor versions of the libraries may also work.
 
-* libc6		v2.1.3
-* libgcc1	v3.0
-* libstdc++6	v5.2
-* libgd3	v2.1
-* libhiredis	v0.13.1
-* libleveldb	v1.18
-* libpq5	v9.4.5
-* libsqlite3-0	v3.5.9
-* zlib1g	v1.1.4
+* libc6 (>= 2.1.3)
+* libgcc1 (>= 1:3.0)
+* libgd3 (>= 2.1.0)
+* libhiredis0.13 (>= 0.13.1)
+* libleveldb1v5 (>= 1.18)
+* libpq5 (>= 9.4.5)
+* libsqlite3-0 (>= 3.5.9)
+* libstdc++6 (>= 5.2)
+* zlib1g (>= 1:1.1.4)
 
 **Packages**
 
-* `32-bit, .tar.gz, installable package`_::
+* `i686 (32 bit) .tar.gz (version 20160531.3-g6a4c2aeb)`_::
 ```
 	MD5: 268826b2373b95549b15d5d501b64446
 	SHA1: 9c349469853992439ba191b3382cf1d39df7c3e2
 	SHA256: df3c975c2a6b6ec8afcd1ef12919e7c0835ccd5425361134dadeaa55c6aff253
 ```
 
-* `64-bit, .tar.gz, installable package`_::
+* `x86_64 (64 bit) .tar.gz (version 20160531.3-g6a4c2aeb)`_::
 ```
 	MD5: 648136aa3cb53b0f9268cfa1076d8855
 	SHA1: 74281537bca04b27a08e04066d8161810999533b
 	SHA256: 13b162c7df9ee8c0820679cbf986ad1ca19aaf8beb633fb8a92726c3110ff5ac
 ```
 
-.. _`32-bit, .tar.gz, installable package`: https://github.com/Rogier-5/minetest-mapper-cpp/releases/download/20160531/minetestmapper-20160531.3-g6a4c2aeb-i686-linux-gnu.debian-stretch.tar.gz
-.. _`64-bit, .tar.gz, installable package`: https://github.com/Rogier-5/minetest-mapper-cpp/releases/download/20160531/minetestmapper-20160531.3-g6a4c2aeb-x86_64-linux-gnu.debian-stretch.tar.gz
+.. _`i686 (32 bit) .tar.gz (version 20160531.3-g6a4c2aeb)`: https://github.com/Rogier-5/minetest-mapper-cpp/releases/download/20160531/minetestmapper-20160531.3-g6a4c2aeb-i686-linux-gnu.debian-stretch.tar.gz
+.. _`x86_64 (64 bit) .tar.gz (version 20160531.3-g6a4c2aeb)`: https://github.com/Rogier-5/minetest-mapper-cpp/releases/download/20160531/minetestmapper-20160531.3-g6a4c2aeb-x86_64-linux-gnu.debian-stretch.tar.gz
 
