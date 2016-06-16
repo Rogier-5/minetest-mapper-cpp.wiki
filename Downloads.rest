@@ -128,8 +128,8 @@ Ubuntu (see Debian)
 
 The Debian stretch packages (see above) may also work on a recent version of Ubuntu.
 
-Plain archive for installation in /usr/local
-............................................
+Tar.gz archive for installation in /usr/local
+.............................................
 
 These were compiled on a current (as of 15 june 2015) version of
 Debian stretch. They might also work on other distributions.
