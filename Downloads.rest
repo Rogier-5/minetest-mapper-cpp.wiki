@@ -126,7 +126,7 @@ Support for all database backends is included (SQLite3, PostgreSQL, LevelDB and 
 Ubuntu (see Debian)
 ...................
 
-The Debian stretch packages (see above) may also work on a recent version of Ubuntu.
+The Debian stretch packages (see above) can also be used on Ubuntu 16.04 Xenial systems.
 
 Tar.gz archive for installation in /usr/local
 .............................................
