@@ -98,7 +98,7 @@ Minetestmapper version 20160531
 
 The following Linux downloads are currently available.
 
-Deb packages (Debian stretch / Ubuntu Xenial)
+Deb packages (Debian Stretch / Ubuntu Xenial)
 .............................................
 
 These were compiled on an up-to-date installation of Debian
@@ -108,7 +108,7 @@ systems, or other derived distributions (e.g. Linux Mint)
 may also work.
 
 The ``.tar.gz`` packages below can also be used, for installing
-minetestmapper in ``/usr/local`` instead.
+minetestmapper in ``/usr/local``, or anywhere else, instead.
 
 Support for all database backends is included (SQLite3, PostgreSQL, LevelDB and Redis).
 
@@ -137,14 +137,14 @@ as of 16 june 2016. It can be used for Fedora 23 or compatible
 systems (CentOS ?). Later versions of Fedora may also work.
 
 Due to a bug in the package builder, this package will try to create
-the directory ``/usr/share/games``. In order to install anyway, use the
-option ``--replacefiles``:
+the directory ``/usr/share/games``, causing an installation conflict.
+In order to install anyway, use the option ``--replacefiles``:
 ```
 	rpm -i --replacefiles <name-of-package>
 ```
 
 The ``.tar.gz`` packages below can also be used, for installing
-minetestmapper in ``/usr/local`` instead.
+minetestmapper in ``/usr/local``, or anywhere else, instead.
 
 Support for all database backends is included (SQLite3, PostgreSQL, LevelDB and Redis).
 
