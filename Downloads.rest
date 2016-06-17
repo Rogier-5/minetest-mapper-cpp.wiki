@@ -98,11 +98,17 @@ Minetestmapper version 20160531
 
 The following Linux downloads are currently available.
 
-Debian stretch packages (.deb)
-..............................
+Deb packages (Debian stretch / Ubuntu Xenial)
+.............................................
 
 These were compiled on an up-to-date installation of Debian
-stretch, as of 15 june 2016.
+stretch, as of 15 june 2016. They can be used for Debian
+stretch or Ubuntu 16.04 Xenial. Later versions of both
+systems, or other derived distributions (e.g. Linux Mint)
+may also work.
+
+The ``.tar.gz`` packages below can also be used, for installing
+minetestmapper in ``/usr/local`` instead.
 
 Support for all database backends is included (SQLite3, PostgreSQL, LevelDB and Redis).
 
@@ -123,19 +129,43 @@ Support for all database backends is included (SQLite3, PostgreSQL, LevelDB and 
 .. _`i386 package (version 20160531.3-g6a4c2aeb)`: https://github.com/Rogier-5/minetest-mapper-cpp/releases/download/20160531/minetestmapper_20160531.3-g6a4c2aeb-1_i386.debian-stretch.deb
 .. _`amd64 package (version 20160531.3-g6a4c2aeb)`: https://github.com/Rogier-5/minetest-mapper-cpp/releases/download/20160531/minetestmapper_20160531.3-g6a4c2aeb-1_amd64.debian-stretch.deb
 
-Ubuntu (see Debian)
-...................
+Rpm package (Fedora)
+.....................
 
-The Debian stretch packages (see above) or the ``.tag.gz`` archives (below) can also
-be used on Ubuntu 16.04 Xenial systems.
+This package was compiled on an up-to-date installation of Fedora 23,
+as of 16 june 2016. It can be used for Fedora 23 or compatible
+systems (CentOS ?). Later versions of Fedora may also work.
 
-They might also work on older or newer Ubuntu systems. This has not been verified.
+Due to a bug in the package builder, this package will try to create
+the directory ``/usr/share/games``. In order to install anyway, use the
+option ``--replacefiles``:
+```
+	rpm -i --replacefiles <name-of-package>
+```
 
-Tar.gz archive for installation in /usr/local
-.............................................
+The ``.tar.gz`` packages below can also be used, for installing
+minetestmapper in ``/usr/local`` instead.
 
-These were compiled on a current (as of 15 june 2015) version of
-Debian stretch. They might also work on other distributions.
+Support for all database backends is included (SQLite3, PostgreSQL, LevelDB and Redis).
+
+* `x86_64 package (version 20160531.5-gfac2d385)`_::
+```
+	MD5: 6db60a20dc7cbb14f817fd53f121285f
+	SHA1: cc38a636983e0e7d098c775cc65f875a7a06266c
+	SHA256: 9712c4a126826b100b6ebb2f68cea50d1a6486b6c6c58f2872e00f971cb6c703
+```
+
+.. _`x86_64 package (version 20160531.5-gfac2d385)`: https://github.com/Rogier-5/minetest-mapper-cpp/releases/download/20160531/minetestmapper-20160531.5-gfac2d385-1-x86_64-redhat-linux.rpm
+
+Tar.gz archives for installation in /usr/local
+..............................................
+
+Versions are available for installation on Debian Stretch, Ubuntu
+16.04 Xenial and Fedora 23. They may also work on more recent versions
+of these distributions.
+
+They might work on other distributions as well, provided the required
+libraries are installed. See below.
 
 Support for all database backends is included (SQLite3, PostgreSQL, LevelDB and Redis).
 
@@ -150,10 +180,10 @@ tar -xf <archive-name> --strip-components=1
 They can be installed in any other place as well, but minetestmapper
 will search for system colors files in ``/usr/local/share/games/minetestmapper``.
 
-**Dependencies**
+**Dependencies (Debian/Ubuntu packages)**
 
-These minetestmapper binaries require the following libraries. Other (later)
-minor versions of the libraries may also work.
+The Debian-built minetestmapper binaries require the following libraries.
+Other (later) minor versions of the libraries may also work.
 
 * libc6 (>= 2.1.3)
 * libgcc1 (>= 1:3.0)
@@ -165,22 +195,45 @@ minor versions of the libraries may also work.
 * libstdc++6 (>= 5.2)
 * zlib1g (>= 1:1.1.4)
 
+**Dependencies (Fedora packages)**
+
+The fedora-built minetestmapper binaries require the following libraries.
+Other (later) minor versions of the libraries may also work.
+
+* libc.so.6
+* libgcc_s.so.1
+* libgd.so.3
+* libhiredis.so.0.12
+* libleveldb.so.1
+* libpq.so.5
+* libsqlite3.so.0
+* libstdc++.so.6
+* libz.so.1
+
+
 **Packages**
 
-* `i686 (32 bit) .tar.gz (version 20160531.3-g6a4c2aeb)`_::
+* `Debian/Ubuntu i686 (32 bit) .tar.gz (version 20160531.3-g6a4c2aeb)`_::
 ```
 	MD5: 268826b2373b95549b15d5d501b64446
 	SHA1: 9c349469853992439ba191b3382cf1d39df7c3e2
 	SHA256: df3c975c2a6b6ec8afcd1ef12919e7c0835ccd5425361134dadeaa55c6aff253
 ```
 
-* `x86_64 (64 bit) .tar.gz (version 20160531.3-g6a4c2aeb)`_::
+* `Debian/Ubuntu x86_64 (64 bit) .tar.gz (version 20160531.3-g6a4c2aeb)`_::
 ```
 	MD5: 648136aa3cb53b0f9268cfa1076d8855
 	SHA1: 74281537bca04b27a08e04066d8161810999533b
 	SHA256: 13b162c7df9ee8c0820679cbf986ad1ca19aaf8beb633fb8a92726c3110ff5ac
 ```
 
-.. _`i686 (32 bit) .tar.gz (version 20160531.3-g6a4c2aeb)`: https://github.com/Rogier-5/minetest-mapper-cpp/releases/download/20160531/minetestmapper-20160531.3-g6a4c2aeb-i686-linux-gnu.debian-stretch.tar.gz
-.. _`x86_64 (64 bit) .tar.gz (version 20160531.3-g6a4c2aeb)`: https://github.com/Rogier-5/minetest-mapper-cpp/releases/download/20160531/minetestmapper-20160531.3-g6a4c2aeb-x86_64-linux-gnu.debian-stretch.tar.gz
+* `Fedora x86_64 (64 bit) .tar.gz (version 20160531.5-gfac2d385)`_::
+```
+	MD5: eeb2819bfdfad625c1a098a2cba2324c
+	SHA1: ee27cc60da4f021ada8a5e7e604fd2bc1e49f17e
+	SHA256: 668f147378da27dd2138a1856bf07de7ec8a08c523ff9607917e3a54123ba192
+```
 
+.. _`Debian/Ubuntu i686 (32 bit) .tar.gz (version 20160531.3-g6a4c2aeb)`: https://github.com/Rogier-5/minetest-mapper-cpp/releases/download/20160531/minetestmapper-20160531.3-g6a4c2aeb-i686-linux-gnu.debian-stretch.tar.gz
+.. _`Debian/Ubuntu x86_64 (64 bit) .tar.gz (version 20160531.3-g6a4c2aeb)`: https://github.com/Rogier-5/minetest-mapper-cpp/releases/download/20160531/minetestmapper-20160531.3-g6a4c2aeb-x86_64-linux-gnu.debian-stretch.tar.gz
+.. _`Fedora x86_64 (64 bit) .tar.gz (version 20160531.5-gfac2d385)`: https://github.com/Rogier-5/minetest-mapper-cpp/releases/download/20160531/minetestmapper-20160531.5-gfac2d385-x86_64-redhat-linux.tar.gz
