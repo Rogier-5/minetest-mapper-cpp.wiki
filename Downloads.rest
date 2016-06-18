@@ -115,7 +115,7 @@ Support for all database backends is included (SQLite3, PostgreSQL, LevelDB and 
 **Installation of the Dependencies**
 
 ```
-	apt-get install libc6 libgcc1 libgd3 libhiredis0.13 libleveldb1v5 libpq5 linsqlite3-0 libstdc++6 zlib1g
+	apt-get install libc6 libgcc1 libgd3 libhiredis0.13 libleveldb1v5 libpq5 libsqlite3-0 libstdc++6 zlib1g
 ```
 
 **Package Downloads**
