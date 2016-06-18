@@ -248,4 +248,4 @@ Command-line for installing these packages on Fedora:
 
 .. _`Debian/Ubuntu i686 (32 bit) .tar.gz (version 20160531.3-g6a4c2aeb)`: https://github.com/Rogier-5/minetest-mapper-cpp/releases/download/20160531/minetestmapper-20160531.3-g6a4c2aeb-i686-linux-gnu.debian-stretch.tar.gz
 .. _`Debian/Ubuntu x86_64 (64 bit) .tar.gz (version 20160531.3-g6a4c2aeb)`: https://github.com/Rogier-5/minetest-mapper-cpp/releases/download/20160531/minetestmapper-20160531.3-g6a4c2aeb-x86_64-linux-gnu.debian-stretch.tar.gz
-.. _`Fedora x86_64 (64 bit) .tar.gz (version 20160531.7-gfade10aa)`: https://github.com/Rogier-5/minetest-mapper-cpp/releases/download/20160531/minetestmapper-20160531.7.gfade10aa.1.x86_64-redhat-linux.tar.gz
+.. _`Fedora x86_64 (64 bit) .tar.gz (version 20160531.7-gfade10aa)`: https://github.com/Rogier-5/minetest-mapper-cpp/releases/download/20160531/minetestmapper-20160531.7-gfade10aa.1-x86_64-redhat-linux.tar.gz
