@@ -137,8 +137,8 @@ Support for all database backends is included (SQLite3, PostgreSQL, LevelDB and 
 .. _`i386 package (version 20160531.3-g6a4c2aeb)`: https://github.com/Rogier-5/minetest-mapper-cpp/releases/download/20160531/minetestmapper_20160531.3-g6a4c2aeb-1_i386.debian-stretch.deb
 .. _`amd64 package (version 20160531.3-g6a4c2aeb)`: https://github.com/Rogier-5/minetest-mapper-cpp/releases/download/20160531/minetestmapper_20160531.3-g6a4c2aeb-1_amd64.debian-stretch.deb
 
-Rpm package (Fedora)
-.....................
+Rpm package (Fedora 23)
+.......................
 
 This package was compiled on an up-to-date installation of Fedora 23,
 as of 16 june 2016. It can be used for Fedora 23 or compatible
