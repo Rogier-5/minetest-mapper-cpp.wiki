@@ -199,7 +199,7 @@ will search for system colors files in ``/usr/local/share/games/minetestmapper``
 **Dependencies (Debian/Ubuntu packages)**
 
 The Debian-built minetestmapper binaries require the following libraries.
-Other (later) minor versions of the libraries may also work.
+Other (later) minor versions of the libraries should also work.
 
 * libc6 (>= 2.1.3)
 * libgcc1 (>= 1:3.0)
@@ -219,8 +219,8 @@ Command-line for installing these packages:
 **Dependencies (Fedora packages)**
 
 The fedora-built minetestmapper binaries require the following libraries.
-Those can be found in the mentioned packages. The versions are those that
-minetestmapper was compiled with. Later versions of the same packages
+They can be found in the packages mentioned. The versions shown are those that
+minetestmapper was compiled with. Later (minor) versions of the same packages
 should also work.
 
 * libc.so.6 (glibc 2.22-17)
