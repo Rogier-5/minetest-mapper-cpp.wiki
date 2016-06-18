@@ -112,6 +112,14 @@ minetestmapper in ``/usr/local``, or anywhere else, instead.
 
 Support for all database backends is included (SQLite3, PostgreSQL, LevelDB and Redis).
 
+**Installation of the Dependencies**
+
+```
+	apt-get install libc6 libgcc1 libgd3 libhiredis0.13 libleveldb1v5 libpq5 linsqlite3-0 libstdc++6 zlib1g
+```
+
+**Package Downloads**
+
 * `i386 package (version 20160531.3-g6a4c2aeb)`_::
 ```
 	MD5: d35250781469d8b14836658619b2422f
@@ -147,6 +155,14 @@ The ``.tar.gz`` packages below can also be used, for installing
 minetestmapper in ``/usr/local``, or anywhere else, instead.
 
 Support for all database backends is included (SQLite3, PostgreSQL, LevelDB and Redis).
+
+**Installation of the dependencies**
+
+```
+	dnf install glibc libgcc gd hiredis postgresql-libs sqlite libstdc++ zlib
+```
+
+**Package Downloads**
 
 * `x86_64 package (version 20160531.7-gfade10aa)`_::
 ```
